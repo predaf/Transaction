@@ -1,0 +1,37 @@
+{
+  "cfg_exchange": "binance",
+  "cfg_mode": "paper",
+  "paper": {
+    "cash": 2000.0,
+    "positions": {},
+    "realized_pnl": 0.0,
+    "fees_paid": 0.0
+  },
+  "positions_meta": {},
+  "pending": {},
+  "pairs": [
+    "\u5e01\u5b89\u4eba\u751f/USDT",
+    "WLFI/USDT",
+    "ZKP/USDT",
+    "PAXG/USDT",
+    "LINK/USDT",
+    "UNI/USDT",
+    "VIRTUAL/USDT",
+    "BCH/USDT",
+    "ENA/USDT",
+    "NEAR/USDT",
+    "ASTER/USDT",
+    "FET/USDT",
+    "PENGU/USDT",
+    "HBAR/USDT",
+    "XPL/USDT",
+    "RENDER/USDT"
+  ],
+  "guard": {
+    "halted": false,
+    "day_start_equity": 2000.0,
+    "peak_equity": 2000.0
+  },
+  "trades": [],
+  "ts": "2026-01-09T06:29:56.090115+00:00"
+}

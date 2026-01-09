@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./:/app
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:9108:9108"

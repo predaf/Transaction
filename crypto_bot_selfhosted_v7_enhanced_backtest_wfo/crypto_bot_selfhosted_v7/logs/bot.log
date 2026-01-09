@@ -1,0 +1,89 @@
+2026-01-08 22:01:01,926 [INFO] Config saved.
+2026-01-08 22:01:01,933 [INFO] Prometheus exporter started on port 9108
+2026-01-08 22:01:01,962 [INFO] Engine start: exchange=binance mode=paper exec=maker_limit
+2026-01-08 22:01:01,963 [INFO] Engine started.
+2026-01-08 22:01:04,994 [INFO] WS: started ticker cache thread
+2026-01-08 22:01:04,995 [INFO] New trading day 2026-01-08. day_start_equity=2000.00
+2026-01-08 22:01:19,544 [INFO] Config saved.
+2026-01-08 22:01:48,780 [INFO] Config saved.
+2026-01-08 22:03:46,804 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, DOGE/USDT, FDUSD/USDT, BNB/USDT, SUI/USDT, USD1/USDT, 币安人生/USDT
+2026-01-08 22:03:48,430 [INFO] WS: connected Binance combined stream (12)
+2026-01-08 22:09:18,074 [INFO] Stop requested.
+2026-01-08 22:09:29,496 [INFO] Applied profile: aggressive
+2026-01-08 22:09:32,384 [WARNING] Engine stopped.
+2026-01-08 22:09:37,670 [INFO] Config saved.
+2026-01-08 22:11:27,850 [INFO] Config saved.
+2026-01-08 22:11:28,022 [INFO] Engine start: exchange=binance mode=live exec=smart_limit
+2026-01-08 22:11:28,022 [INFO] Engine started.
+2026-01-08 22:11:34,110 [INFO] WS: started ticker cache thread
+2026-01-08 22:11:34,392 [INFO] New trading day 2026-01-08. day_start_equity=0.00
+2026-01-08 22:14:34,760 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, DOGE/USDT, FDUSD/USDT, BNB/USDT, SUI/USDT, USD1/USDT, TRX/USDT, TAO/USDT, 币安人生/USDT, ADA/USDT, BROCCOLI714/USDT
+2026-01-08 22:14:36,297 [INFO] WS: connected Binance combined stream (16)
+2026-01-08 22:14:39,785 [WARNING] MarketGuard tripped: breadth negative 81.2% >= 65.0%
+2026-01-08 22:18:11,839 [INFO] Stop requested.
+2026-01-08 22:18:17,317 [INFO] Config saved.
+2026-01-08 22:18:17,363 [INFO] Engine start: exchange=binance mode=live exec=smart_limit
+2026-01-08 22:18:17,363 [INFO] Engine started.
+2026-01-08 22:18:22,534 [INFO] WS: started ticker cache thread
+2026-01-08 22:18:22,815 [INFO] New trading day 2026-01-08. day_start_equity=0.00
+2026-01-08 22:18:28,650 [WARNING] Engine stopped.
+2026-01-08 22:21:30,516 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, DOGE/USDT, FDUSD/USDT, BNB/USDT, SUI/USDT, USD1/USDT, TRX/USDT, TAO/USDT, 币安人生/USDT, ADA/USDT, ZKP/USDT
+2026-01-08 22:21:30,845 [INFO] Stop requested.
+2026-01-08 22:21:32,080 [INFO] WS: connected Binance combined stream (16)
+2026-01-08 22:21:36,268 [WARNING] MarketGuard tripped: breadth negative 68.8% >= 65.0%
+2026-01-08 22:21:37,806 [INFO] Config saved.
+2026-01-08 22:21:37,884 [INFO] Engine start: exchange=binance mode=live exec=smart_limit
+2026-01-08 22:21:37,884 [INFO] Engine started.
+2026-01-08 22:21:42,771 [INFO] WS: started ticker cache thread
+2026-01-08 22:21:43,069 [INFO] New trading day 2026-01-08. day_start_equity=0.00
+2026-01-08 22:21:54,192 [WARNING] Engine stopped.
+2026-01-08 22:24:57,786 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, DOGE/USDT, FDUSD/USDT, BNB/USDT, SUI/USDT, USD1/USDT, TRX/USDT, TAO/USDT, 币安人生/USDT, ADA/USDT, ZKP/USDT
+2026-01-08 22:24:59,561 [INFO] WS: connected Binance combined stream (16)
+2026-01-08 22:25:04,104 [WARNING] MarketGuard tripped: breadth negative 68.8% >= 65.0%
+2026-01-08 22:32:58,350 [WARNING] MarketGuard tripped: breadth negative 68.8% >= 65.0%
+2026-01-08 22:42:56,389 [INFO] Selected pairs: BREV/USDT, BROCCOLI714/USDT, PAXG/USDT, VIRTUAL/USDT, WLFI/USDT, BCH/USDT, UNI/USDT, LINK/USDT, PENGU/USDT, NEAR/USDT, ENA/USDT, XPL/USDT, ASTER/USDT, FET/USDT, RENDER/USDT, AVAX/USDT
+2026-01-08 23:01:13,767 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, FDUSD/USDT, DOGE/USDT, BNB/USDT, SUI/USDT, USD1/USDT, 币安人生/USDT, TRX/USDT, TAO/USDT, BREV/USDT, ADA/USDT
+2026-01-08 23:07:27,790 [INFO] Stop requested.
+2026-01-08 23:07:31,486 [INFO] Config saved.
+2026-01-08 23:07:31,689 [INFO] Engine start: exchange=binance mode=paper exec=smart_limit
+2026-01-08 23:07:31,689 [INFO] Engine started.
+2026-01-08 23:07:32,128 [WARNING] Engine stopped.
+2026-01-08 23:07:37,108 [INFO] WS: started ticker cache thread
+2026-01-08 23:07:37,108 [INFO] New trading day 2026-01-08. day_start_equity=2000.00
+2026-01-08 23:07:37,140 [INFO] Stop requested.
+2026-01-08 23:07:37,597 [INFO] Config saved.
+2026-01-08 23:07:37,633 [INFO] Engine start: exchange=binance mode=paper exec=smart_limit
+2026-01-08 23:07:37,633 [INFO] Engine started.
+2026-01-08 23:07:42,263 [INFO] WS: started ticker cache thread
+2026-01-08 23:07:42,263 [INFO] New trading day 2026-01-08. day_start_equity=2000.00
+2026-01-08 23:10:37,030 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, FDUSD/USDT, DOGE/USDT, BNB/USDT, SUI/USDT, USD1/USDT, 币安人生/USDT, TRX/USDT, TAO/USDT, ADA/USDT, BROCCOLI714/USDT
+2026-01-08 23:10:40,001 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, FDUSD/USDT, DOGE/USDT, BNB/USDT, SUI/USDT, USD1/USDT, 币安人生/USDT, TRX/USDT, TAO/USDT, BROCCOLI714/USDT, ADA/USDT
+2026-01-08 23:10:41,485 [INFO] WS: connected Binance combined stream (16)
+2026-01-08 23:11:00,902 [WARNING] Engine stopped.
+2026-01-08 23:21:50,000 [INFO] Stop requested.
+2026-01-08 23:21:50,392 [INFO] Config saved.
+2026-01-08 23:21:50,439 [INFO] Engine start: exchange=binance mode=paper exec=smart_limit
+2026-01-08 23:21:50,439 [INFO] Engine started.
+2026-01-08 23:21:57,264 [INFO] WS: started ticker cache thread
+2026-01-08 23:21:57,264 [INFO] New trading day 2026-01-08. day_start_equity=2000.00
+2026-01-08 23:22:05,555 [WARNING] Engine stopped.
+2026-01-08 23:25:06,517 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, FDUSD/USDT, DOGE/USDT, BNB/USDT, SUI/USDT, USD1/USDT, TRX/USDT, 币安人生/USDT, TAO/USDT, BROCCOLI714/USDT, ADA/USDT
+2026-01-08 23:25:08,086 [INFO] WS: connected Binance combined stream (16)
+2026-01-08 23:43:10,258 [INFO] Selected pairs: BREV/USDT, PAXG/USDT, ZKP/USDT, BCH/USDT, VIRTUAL/USDT, LINK/USDT, UNI/USDT, WLFI/USDT, PENGU/USDT, FET/USDT, ENA/USDT, NEAR/USDT, ASTER/USDT, AVAX/USDT, RENDER/USDT, XPL/USDT
+2026-01-09 00:01:28,256 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, FDUSD/USDT, DOGE/USDT, BNB/USDT, SUI/USDT, USD1/USDT, TRX/USDT, 币安人生/USDT, TAO/USDT, BROCCOLI714/USDT, ADA/USDT
+2026-01-09 00:19:41,944 [INFO] Selected pairs: 币安人生/USDT, BREV/USDT, PAXG/USDT, ZKP/USDT, VIRTUAL/USDT, BCH/USDT, LINK/USDT, WLFI/USDT, UNI/USDT, PENGU/USDT, ENA/USDT, NEAR/USDT, FET/USDT, ASTER/USDT, AVAX/USDT, RENDER/USDT
+2026-01-09 00:28:37,642 [WARNING] MarketGuard tripped: breadth negative 68.8% >= 65.0%
+2026-01-09 00:33:47,347 [WARNING] MarketGuard tripped: breadth negative 87.5% >= 65.0%
+2026-01-09 00:37:32,014 [INFO] Selected pairs: USDC/USDT, BTC/USDT, ETH/USDT, ZEC/USDT, SOL/USDT, XRP/USDT, FDUSD/USDT, DOGE/USDT, BNB/USDT, SUI/USDT, USD1/USDT, TRX/USDT, TAO/USDT, ADA/USDT, BROCCOLI714/USDT, BREV/USDT
+2026-01-09 00:39:06,107 [WARNING] MarketGuard tripped: breadth negative 81.2% >= 65.0%
+2026-01-09 00:44:16,396 [WARNING] MarketGuard tripped: breadth negative 93.8% >= 65.0%
+2026-01-09 00:49:44,019 [WARNING] MarketGuard tripped: breadth negative 93.8% >= 65.0%
+2026-01-09 03:51:59,693 [WARNING] WS: loop error: no close frame received or sent
+2026-01-09 03:52:05,849 [INFO] WS: connected Binance combined stream (16)
+2026-01-09 03:52:06,298 [WARNING] API retry 1/6 after error RequestTimeout: sleeping 300ms
+2026-01-09 08:24:11,043 [WARNING] API retry 1/6 after error NetworkError: sleeping 364ms
+2026-01-09 08:24:12,384 [WARNING] WS: loop error: no close frame received or sent
+2026-01-09 08:24:16,406 [INFO] New trading day 2026-01-09. day_start_equity=2000.00
+2026-01-09 08:24:18,891 [INFO] WS: connected Binance combined stream (16)
+2026-01-09 08:27:00,717 [INFO] Selected pairs: 币安人生/USDT, WLFI/USDT, ZKP/USDT, PAXG/USDT, LINK/USDT, UNI/USDT, VIRTUAL/USDT, BCH/USDT, ENA/USDT, NEAR/USDT, ASTER/USDT, FET/USDT, PENGU/USDT, HBAR/USDT, XPL/USDT, RENDER/USDT
+2026-01-09 08:27:51,028 [WARNING] MarketGuard tripped: breadth negative 68.8% >= 65.0%
